@@ -14,5 +14,3 @@ Inspired by Zheng et al. (npj Climate and Atmospheric Science, 2026).
 - Interpretation in the context of recent atmospheric science literature
 
 Ready to run on free Google Colab.
-
-**Note:** The full notebook has been prepared and is available for download; minor typo fixed ("he closure" → "the closure").
